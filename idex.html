@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentorus Skills Profile Builder</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <div class="container">
+        <h1>Mentorus Skills Profile Builder</h1>
+        <div id="status-message" class="status">Validation Ready</div>
+        
+        <div id="assessment-container" style="display:block;">
+            <h2>Stage 1: Initial Skills Assessment (Choose Your Preference)</h2>
+            <div id="questions-list">
+                </div>
+            <button id="submit-assessment" onclick="processAssessment()">Submit Assessment</button>
+        </div>
+
+        <div id="validation-container" style="display:none;">
+            <h2>Stage 2: Top 5 Skill Validation</h2>
+            <div id="validation-content">
+                </div>
+            <button id="validate-button" onclick="validateSkill()">Validate & Next Skill</button>
+        </div>
+
+        <div id="result-container" style="display:none;">
+            <h2>✅ Skill Profile Complete!</h2>
+            <p>Your Top 5 skills have been validated successfully.</p>
+            <p><strong>Core Learning Style:</strong> <span id="learning-style"></span></p>
+            <p><strong>Validated Skills:</strong> <span id="final-skills"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
